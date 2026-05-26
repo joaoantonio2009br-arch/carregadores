@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CARREGADORES</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="header">
+  <div id="title">CARREGADORES</div>
+  <div class="players">
+    <div class="player-hud"><div class="dot dot1"></div><span>J1 — WASD</span></div>
+    <div class="player-hud"><div class="dot dot2"></div><span>J2 — ↑↓←→</span></div>
+    <div class="player-hud" style="margin-left:12px">
+      <span id="fb-status" style="font-size:11px;color:#666">📱 Aguardando controles...</span>
+    </div>
+  </div>
+  <div id="info">
+    FASE <span id="lvl">1</span>/<span id="total"></span>
+    &nbsp;|&nbsp;
+    <span id="steps">PASSOS: 0</span>
+    &nbsp;|&nbsp;
+    <span style="color:#666;font-size:11px">R = reiniciar fase</span>
+  </div>
+</div>
+
+<div id="game-wrap">
+  <canvas id="game"></canvas>
+  <div id="hint"></div>
+  <div id="controls">
+    <div class="control-block">
+      <div class="keys">
+        <div class="row"><div class="key p1">W</div></div>
+        <div class="row">
+          <div class="key p1">A</div><div class="key p1">S</div><div class="key p1">D</div>
+        </div>
+      </div>
+    </div>
+    <div class="plus">+</div>
+    <div class="control-block">
+      <div class="keys">
+        <div class="row"><div class="key p2">↑</div></div>
+        <div class="row">
+          <div class="key p2">←</div><div class="key p2">↓</div><div class="key p2">→</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="overlay">
+  <div class="modal">
+    <div class="emoji">📦</div>
+    <h1>CARREGADORES</h1>
+    <p>
+      Cada jogador leva <strong>sua caixa</strong> ao objetivo.<br><br>
+      <span style="color:#00e5ff">● Azul</span> = Jogador 1 &nbsp;|&nbsp;
+      <span style="color:#ff6b35">● Laranja</span> = Jogador 2<br><br>
+      Os caminhos às vezes se cruzam — precisarão se coordenar!<br><br>
+      <span style="color:#666;font-size:12px">📱 Controle pelo celular: abra <strong>controle.html</strong></span>
+    </p>
+    <button onclick="startGame()">JOGAR</button>
+  </div>
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>
